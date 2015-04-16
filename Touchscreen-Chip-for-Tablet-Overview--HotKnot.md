@@ -1,3 +1,8 @@
+
+
+
+
+
 Touchscreen Chip for Tablet Overview--HotKnot
 
 Goodix integrates HotKnot configurations. This remarkable technology allows interactive information transfer between digital devices (phones, tablets, laptop) via screen touching screen, without requiring an external network.
@@ -37,7 +42,8 @@ GT9271: Channel (DxS) is 32*30;
 Package (mm) is 8*8;
 Size is ≤10.1”;
 Points is 10.
-If you want to know more about Touchscreen Chip for Mobile Phone Overview from Goodix, such as [touch screen controller](http://www.goodix.com/Products/touchscreen-chip-for-tablet/), NFC technology supplier, fingerprint module and many other touch screen controller, please feel free to contact us.
+If you want to know more about Touchscreen Chip for Mobile Phone Overview from Goodix, such as [NFC technology](http://www.goodix.com/Products/touchscreen-chip-for-mobilephone/hotknot/), NFC technology supplier, [fingerprint module](http://www.goodix.com/) and many other [touch screen controller](http://www.goodix.com/Products/touchscreen-chip-for-tablet/), please feel free to contact us.
+
 
 
 
